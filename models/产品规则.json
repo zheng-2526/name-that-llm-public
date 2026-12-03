@@ -1,0 +1,157 @@
+{
+  "version": "4.0",
+  "scopes": {
+    "zh_chat": {
+      "weight": 0,
+      "offset": -0.00999999999999987,
+      "gates": {
+        "Claude": 0.5048474669456482,
+        "GPT": 0.9828654527664185,
+        "Gemini": 0.7087522745132446
+      },
+      "panel": "Arena",
+      "metrics": {
+        "known": 335,
+        "unknown": 143,
+        "judged_known": 158,
+        "correct": 147,
+        "false_known": 8,
+        "coverage": 0.4716417910447761,
+        "precision": 0.930379746835443,
+        "unknown_fpr": 0.055944055944055944,
+        "all_precision": 0.8855421686746988,
+        "groups": 273
+      },
+      "families": {
+        "Claude": {
+          "rows": 111,
+          "judged": 89,
+          "hits": 89,
+          "issued": 100,
+          "groups": 111
+        },
+        "GPT": {
+          "rows": 89,
+          "judged": 15,
+          "hits": 10,
+          "issued": 11,
+          "groups": 89
+        },
+        "Gemini": {
+          "rows": 70,
+          "judged": 48,
+          "hits": 48,
+          "issued": 55,
+          "groups": 70
+        }
+      }
+    },
+    "zh_writing": {
+      "weight": 0.25,
+      "offset": -0.09499999999999995,
+      "gates": {
+        "Claude": 0.5243642926216125,
+        "GLM": 0.3022785186767578,
+        "GPT": 0.30901309847831726,
+        "Gemini": 0.38148313760757446,
+        "豆包": 0.21914219856262207
+      },
+      "panel": "HoWToBench",
+      "metrics": {
+        "known": 613,
+        "unknown": 92,
+        "judged_known": 466,
+        "correct": 400,
+        "false_known": 3,
+        "coverage": 0.7601957585644372,
+        "precision": 0.8583690987124464,
+        "unknown_fpr": 0.03260869565217391,
+        "all_precision": 0.8528784648187633,
+        "groups": 104
+      },
+      "families": {
+        "Claude": {
+          "rows": 104,
+          "judged": 89,
+          "hits": 89,
+          "issued": 111,
+          "groups": 104
+        },
+        "GLM": {
+          "rows": 104,
+          "judged": 88,
+          "hits": 75,
+          "issued": 89,
+          "groups": 104
+        },
+        "GPT": {
+          "rows": 104,
+          "judged": 98,
+          "hits": 97,
+          "issued": 115,
+          "groups": 104
+        },
+        "Gemini": {
+          "rows": 100,
+          "judged": 76,
+          "hits": 66,
+          "issued": 74,
+          "groups": 100
+        },
+        "豆包": {
+          "rows": 100,
+          "judged": 75,
+          "hits": 73,
+          "issued": 80,
+          "groups": 100
+        }
+      }
+    },
+    "en_chat": {
+      "weight": 0,
+      "offset": 0.0750000000000002,
+      "gates": {
+        "Claude": 0.28205406665802,
+        "GPT": 0.44197794795036316,
+        "Gemini": 0.2742360532283783
+      },
+      "panel": "Arena",
+      "metrics": {
+        "known": 741,
+        "unknown": 995,
+        "judged_known": 353,
+        "correct": 300,
+        "false_known": 49,
+        "coverage": 0.47638326585695007,
+        "precision": 0.8498583569405099,
+        "unknown_fpr": 0.04924623115577889,
+        "all_precision": 0.746268656716418,
+        "groups": 1231
+      },
+      "families": {
+        "Claude": {
+          "rows": 134,
+          "judged": 119,
+          "hits": 119,
+          "issued": 154,
+          "groups": 134
+        },
+        "GPT": {
+          "rows": 138,
+          "judged": 90,
+          "hits": 86,
+          "issued": 118,
+          "groups": 138
+        },
+        "Gemini": {
+          "rows": 136,
+          "judged": 100,
+          "hits": 95,
+          "issued": 130,
+          "groups": 136
+        }
+      }
+    }
+  },
+  "verification": "ddcd86f25baf01a0e28a377fbde20dd4595d6b55d9a8e38fae60ac0f133dc86c"
+}

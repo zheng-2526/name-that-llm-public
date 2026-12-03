@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env
+dist/
+data/
+*.jsonl
+*.csv
+*.parquet
+*.sqlite*
+*.db
+*.npz
+*.gguf
+*.safetensors
+*.zip
