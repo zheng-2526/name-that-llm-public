@@ -4,6 +4,12 @@
 
 **[下载最新版 Windows x64 软件](https://github.com/zheng-2526/name-that-llm-public/releases/latest)** · [识别方法与评测](docs/METHOD.md) · [支持项目](SUPPORT.md)
 
+## 内部数据征集
+
+参与者可以把自己选定的真实 AI 回答整理成 ZIP，以邮件附件发至 [08250735@cumt.edu.cn](mailto:08250735@cumt.edu.cn)。请先核对回答来源、脱敏内容和使用意愿。GitHub 仓库只提供工具与说明。
+
+[提交步骤与收集范围](https://github.com/zheng-2526/name-that-llm-public/blob/main/CONTRIBUTING.md) · [下载离线勾选与打包页](https://github.com/zheng-2526/name-that-llm-public/raw/refs/heads/main/docs/data-collection/select-and-pack.html?download=1) · [复制给 AI 的整理指令](https://raw.githubusercontent.com/zheng-2526/name-that-llm-public/main/docs/data-collection/AI-INSTRUCTIONS.txt)
+
 ## 运行软件
 
 1. 从发布页的 Assets 下载 `NameThatLLM-v4.0.0-Windows-x64.zip` 并完整解压。GitHub 自动生成的 Source code 压缩包只包含源码。
