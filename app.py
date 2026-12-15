@@ -39,8 +39,7 @@ class Detector:
             rule = self.rules[key]
             probabilities = mixed(lexical, style, rule["weight"])
             decision = score_rows(probabilities, model.classes, rule["gates"], rule["offset"])[0][2]
-            results.append({"scope": key, "decision": decision, "panel": rule["panel"],
-                            "families": list(rule["gates"])})
+            results.append({"scope": key, "decision": decision, "families": list(rule["gates"])})
         if scene == "auto":
             return {"decision": REJECT, "reason": "来源未确定，请结合场景查看线索。", "scenarios": results}
         return results[0]
@@ -60,7 +59,7 @@ def window(detector):
     from tkinter import ttk, filedialog
 
     root = tk.Tk()
-    root.title("Name That LLM · 多语言模型来源识别 v4.0.1")
+    root.title("Name That LLM · 多语言模型来源识别 v4.0.2")
     root.geometry("760x540")
     box = ttk.Frame(root, padding=18)
     box.pack(fill="both", expand=True)

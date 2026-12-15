@@ -24,8 +24,4 @@ Name That LLM 分析一条回答的文字和排版，找出写作习惯与它最
 
 这个工具适合研究模型的写作习惯。仅凭识别结果，无法判断作者是否使用了 AI。
 
-## 数据来源
-
-中英文对话评测使用 Arena，中文命题写作评测使用 HoWToBench。研究还使用了 Name That LLM 扩展语料。各数据源的使用条件见原发布页。[Arena](https://huggingface.co/datasets/lmarena-ai/arena-human-preference-140k) · [HoWToBench](https://huggingface.co/datasets/andrewzhuoerfeng/HowToBench) · [Name That LLM 扩展语料](https://www.kaggle.com/datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset)
-
 [返回项目首页](../README.md) · [下载 Windows 版](https://github.com/zheng-2526/name-that-llm-public/releases/latest)
