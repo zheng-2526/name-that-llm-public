@@ -1,4 +1,4 @@
-"""Rebuild the v4.0.0 public Windows package from the frozen runtime and two model heads."""
+"""Rebuild the v4.0.1 public Windows package from the frozen runtime and two model heads."""
 import argparse
 import hashlib
 import json
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_DIGEST = "3b980a7faa0dbc7f61e010d71956bd27eb3b721e2e9b04a36311d84cb575d9bf"
 SOURCES = ("app.py", "reader.py", "text_language.py", "Start.cmd", "README.md", "SUPPORT.md",
            "docs/METHOD.md", "models/产品规则.json", "models/en_模型.json", "models/zh_模型.json")
-NAME = "NameThatLLM-v4.0.0-Windows-x64.zip"
+NAME = "NameThatLLM-v4.0.1-Windows-x64.zip"
 
 
 def digest(data):

@@ -9,6 +9,7 @@ from text_language import language
 
 ROOT = Path(__file__).resolve().parent
 SCENES = {"auto": "来源未确定", "chat": "对话回答", "writing": "中文命题写作"}
+SCOPE_LABELS = {"zh_chat": "中文对话", "en_chat": "英文对话", "zh_writing": "中文命题写作"}
 REJECT = "证据不足"
 
 
@@ -39,7 +40,7 @@ class Detector:
             probabilities = mixed(lexical, style, rule["weight"])
             decision = score_rows(probabilities, model.classes, rule["gates"], rule["offset"])[0][2]
             results.append({"scope": key, "decision": decision, "panel": rule["panel"],
-                            "metrics": rule["metrics"], "families": list(rule["gates"])})
+                            "families": list(rule["gates"])})
         if scene == "auto":
             return {"decision": REJECT, "reason": "来源未确定，请结合场景查看线索。", "scenarios": results}
         return results[0]
@@ -48,13 +49,10 @@ class Detector:
 def describe(result):
     if "scenarios" in result:
         return result["reason"] + "\n\n" + "\n".join(
-            r["panel"] + "　" + r["decision"] for r in result["scenarios"])
-    if "metrics" not in result:
+            SCOPE_LABELS[r["scope"]] + "　" + r["decision"] for r in result["scenarios"])
+    if "reason" in result:
         return result["decision"] + "　" + result["reason"]
-    m = result["metrics"]
-    return (f"场景候选　{result['decision']}\n评测来源　{result['panel']}\n"
-            f"独立复测　已知家族 {m['known']} 条，判断 {m['judged_known']} 条，正确 {m['correct']} 条。"
-            f"候选外 {m['unknown']} 条，误认 {m['false_known']} 条。")
+    return f"{SCOPE_LABELS[result['scope']]}　{result['decision']}"
 
 
 def window(detector):
@@ -62,7 +60,7 @@ def window(detector):
     from tkinter import ttk, filedialog
 
     root = tk.Tk()
-    root.title("Name That LLM · 多语言模型来源识别 v4.0.0")
+    root.title("Name That LLM · 多语言模型来源识别 v4.0.1")
     root.geometry("760x540")
     box = ttk.Frame(root, padding=18)
     box.pack(fill="both", expand=True)
